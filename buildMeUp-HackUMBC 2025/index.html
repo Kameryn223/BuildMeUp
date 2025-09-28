@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Build Me Up - Educational Success Platform</title>
+    <meta name="description" content="Comprehensive educational platform for high school and college students - AP Classes, SAT Prep, College Admissions, FAFSA Help, and more.">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <link rel="stylesheet" href="css/ap-classes.css">
+    <link rel="stylesheet" href="css/sat-prep.css">
+    <link rel="stylesheet" href="css/college-admissions.css">
+    <link rel="stylesheet" href="css/fafsa-help.css">
+    <link rel="stylesheet" href="css/internships.css">
+    <link rel="stylesheet" href="css/majors-minors.css">
+    <link rel="stylesheet" href="css/ask-ai.css">
+    <link rel="stylesheet" href="css/statistics.css">
+    <link rel="stylesheet" href="css/college-database.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="nav-logo">
+                    <a href="#home" class="logo-link">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span class="logo-text">Build Me Up</span>
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#ap-classes" class="nav-link" data-section="ap-classes">
+                            <i class="fas fa-book-open"></i>
+                            <span>AP Classes</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#sat-prep" class="nav-link" data-section="sat-prep">
+                            <i class="fas fa-pencil-alt"></i>
+                            <span>SAT Prep</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#college-admissions" class="nav-link" data-section="college-admissions">
+                            <i class="fas fa-university"></i>
+                            <span>College Admissions</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#fafsa-help" class="nav-link" data-section="fafsa-help">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>FAFSA Help</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#internships" class="nav-link" data-section="internships">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Internships</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#majors-minors" class="nav-link" data-section="majors-minors">
+                            <i class="fas fa-compass"></i>
+                            <span>Majors & Minors</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#ai-assistant" class="nav-link" data-section="ai-assistant">
+                            <i class="fas fa-robot"></i>
+                            <span>Ask AI</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#statistics" class="nav-link" data-section="statistics">
+                            <i class="fas fa-chart-bar"></i>
+                            <span>Statistics</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#college-database" class="nav-link" data-section="college-database">
+                            <i class="fas fa-database"></i>
+                            <span>College Database</span>
+                        </a>
+                    </li>
+                </ul>
+
+                <!-- User Actions -->
+                <div class="nav-actions">
+                    <div class="stats-counter">
+                        <i class="fas fa-chart-line"></i>
+                        <span id="user-stats">0</span>
+                    </div>
+                    <button class="btn-signin" id="signin-btn">
+                        <i class="fas fa-user"></i>
+                        <span>Sign In</span>
+                    </button>
+                </div>
+
+                <!-- Mobile Menu Toggle -->
+                <div class="mobile-menu-toggle" id="mobile-menu-toggle">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="mobile-nav" id="mobile-nav">
+            <ul class="mobile-nav-menu">
+                <li><a href="#ap-classes" class="mobile-nav-link" data-section="ap-classes"><i class="fas fa-book-open"></i>AP Classes</a></li>
+                <li><a href="#sat-prep" class="mobile-nav-link" data-section="sat-prep"><i class="fas fa-pencil-alt"></i>SAT Prep</a></li>
+                <li><a href="#college-admissions" class="mobile-nav-link" data-section="college-admissions"><i class="fas fa-university"></i>College Admissions</a></li>
+                <li><a href="#fafsa-help" class="mobile-nav-link" data-section="fafsa-help"><i class="fas fa-dollar-sign"></i>FAFSA Help</a></li>
+                <li><a href="#internships" class="mobile-nav-link" data-section="internships"><i class="fas fa-briefcase"></i>Internships</a></li>
+                <li><a href="#majors-minors" class="mobile-nav-link" data-section="majors-minors"><i class="fas fa-compass"></i>Majors & Minors</a></li>
+                <li><a href="#ai-assistant" class="mobile-nav-link" data-section="ai-assistant"><i class="fas fa-robot"></i>Ask AI</a></li>
+                <li><a href="#statistics" class="mobile-nav-link" data-section="statistics"><i class="fas fa-chart-bar"></i>Statistics</a></li>
+                <li><a href="#college-database" class="mobile-nav-link" data-section="college-database"><i class="fas fa-database"></i>College Database</a></li>
+            </ul>
+            <div class="mobile-nav-actions">
+                <div class="mobile-stats">
+                    <i class="fas fa-chart-line"></i>
+                    <span>Statistics: <span id="mobile-user-stats">0</span></span>
+                </div>
+                <button class="mobile-signin-btn">
+                    <i class="fas fa-user"></i>
+                    Sign In / Login
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero-section active-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1 class="hero-title">Build Me Up</h1>
+                    <p class="hero-subtitle">Your comprehensive educational success platform</p>
+                    <p class="hero-description">
+                        Empowering high school and college students with the tools, resources, and guidance needed to excel academically and achieve their educational goals.
+                    </p>
+                    <div class="hero-actions">
+                        <button class="btn-primary" id="get-started-btn">
+                            <i class="fas fa-rocket"></i>
+                            Get Started
+                        </button>
+                        <button class="btn-secondary" id="learn-more-btn">
+                            <i class="fas fa-info-circle"></i>
+                            Learn More
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-number" id="students-helped">1,250+</div>
+                        <div class="stat-label">Students Helped</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="success-rate">94%</div>
+                        <div class="stat-label">Success Rate</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="resources-available">500+</div>
+                        <div class="stat-label">Resources Available</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Actions Grid -->
+            <div class="quick-actions-section">
+                <div class="container">
+                    <h2 class="section-title">Quick Actions</h2>
+                    <div class="quick-actions-grid">
+                        <div class="action-card" data-section="ap-classes">
+                            <div class="action-icon">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                            <h3 class="action-title">AP Classes</h3>
+                            <p class="action-description">Study guides, practice tests, and expert tips for all AP subjects</p>
+                            <button class="action-btn">Explore AP Classes</button>
+                        </div>
+                        <div class="action-card" data-section="sat-prep">
+                            <div class="action-icon">
+                                <i class="fas fa-pencil-alt"></i>
+                            </div>
+                            <h3 class="action-title">SAT Prep</h3>
+                            <p class="action-description">Comprehensive SAT preparation with strategies and practice materials</p>
+                            <button class="action-btn">Start SAT Prep</button>
+                        </div>
+                        <div class="action-card" data-section="college-admissions">
+                            <div class="action-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <h3 class="action-title">College Admissions</h3>
+                            <p class="action-description">Navigate the college application process with expert guidance</p>
+                            <button class="action-btn">Get Admission Help</button>
+                        </div>
+                        <div class="action-card" data-section="fafsa-help">
+                            <div class="action-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <h3 class="action-title">FAFSA Help</h3>
+                            <p class="action-description">Financial aid guidance and scholarship opportunities</p>
+                            <button class="action-btn">Find Financial Aid</button>
+                        </div>
+                        <div class="action-card" data-section="internships">
+                            <div class="action-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3 class="action-title">Internships</h3>
+                            <p class="action-description">Discover internship opportunities to build your career</p>
+                            <button class="action-btn">Browse Internships</button>
+                        </div>
+                        <div class="action-card" data-section="majors-minors">
+                            <div class="action-icon">
+                                <i class="fas fa-compass"></i>
+                            </div>
+                            <h3 class="action-title">Majors & Minors</h3>
+                            <p class="action-description">Explore academic programs and career paths</p>
+                            <button class="action-btn">Explore Majors</button>
+                        </div>
+                        <div class="action-card" data-section="ai-assistant">
+                            <div class="action-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <h3 class="action-title">Ask AI</h3>
+                            <p class="action-description">Get instant help with your academic questions</p>
+                            <button class="action-btn">Chat with AI</button>
+                        </div>
+                        <div class="action-card" data-section="college-database">
+                            <div class="action-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h3 class="action-title">College Database</h3>
+                            <p class="action-description">Search and compare colleges nationwide</p>
+                            <button class="action-btn">Search Colleges</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Content Sections -->
+        <section id="ap-classes" class="content-section">
+            <!-- AP Classes content will be dynamically generated by ap-classes.js -->
+        </section>
+
+        <section id="sat-prep" class="content-section">
+            <!-- SAT Prep content will be dynamically generated by sat-prep.js -->
+        </section>
+
+        <section id="college-admissions" class="content-section">
+            <div class="container">
+                <!-- Content will be dynamically generated by college-admissions.js -->
+            </div>
+        </section>
+
+        <section id="fafsa-help" class="content-section">
+            <div class="container">
+                <!-- Content will be dynamically generated by fafsa-help.js -->
+            </div>
+        </section>
+
+        <section id="internships" class="content-section">
+            <div class="container">
+                <!-- Content will be dynamically generated by internships.js -->
+            </div>
+        </section>
+
+        <section id="majors-minors" class="content-section">
+            <div class="container">
+                <!-- Content will be dynamically generated by majors-minors.js -->
+            </div>
+        </section>
+
+        <section id="ai-assistant" class="content-section">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a> > <span>AI Assistant</span>
+                </div>
+                <h2 class="page-title">AI Assistant</h2>
+                <p class="page-description">Get instant help with your academic questions, generate educational images, and research information with our intelligent AI assistant.</p>
+                <!-- AI Assistant interface will be dynamically generated by ask-ai.js -->
+            </div>
+        </section>
+
+        <section id="statistics" class="content-section">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a> > <span>Statistics</span>
+                </div>
+                <!-- Statistics dashboard will be dynamically generated by statistics.js -->
+            </div>
+        </section>
+
+        <section id="college-database" class="content-section">
+            <div class="container">
+                <div class="breadcrumb">
+                    <a href="#home">Home</a> > <span>College Database</span>
+                </div>
+                <h2 class="page-title">College Database</h2>
+                <p class="page-description">Search, compare, and explore colleges nationwide to find your perfect match.</p>
+                <div class="content-placeholder">
+                    <i class="fas fa-database"></i>
+                    <p>College Database content will be implemented here</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">Build Me Up</h3>
+                    <p class="footer-description">Empowering students to achieve their educational goals through comprehensive resources and expert guidance.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Academic Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="#ap-classes">AP Classes</a></li>
+                        <li><a href="#sat-prep">SAT Preparation</a></li>
+                        <li><a href="#college-admissions">College Admissions</a></li>
+                        <li><a href="#fafsa-help">Financial Aid</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Career & College</h4>
+                    <ul class="footer-links">
+                        <li><a href="#internships">Internships</a></li>
+                        <li><a href="#majors-minors">Majors & Minors</a></li>
+                        <li><a href="#college-database">College Database</a></li>
+                        <li><a href="#ai-assistant">AI Assistant</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle">Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#help">Help Center</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-stats">
+                    <div class="footer-stat">
+                        <span class="footer-stat-number" data-stat="studentsHelped">1,250+</span>
+                        <span class="footer-stat-label">Students Helped</span>
+                    </div>
+                    <div class="footer-stat">
+                        <span class="footer-stat-number" data-stat="questionsAnswered">2,847</span>
+                        <span class="footer-stat-label">Questions Answered</span>
+                    </div>
+                    <div class="footer-stat">
+                        <span class="footer-stat-number" data-stat="practiceTestsTaken">1,563</span>
+                        <span class="footer-stat-label">Tests Taken</span>
+                    </div>
+                    <div class="footer-stat">
+                        <span class="footer-stat-number" data-stat="resourcesAvailable">500+</span>
+                        <span class="footer-stat-label">Resources</span>
+                    </div>
+                </div>
+                <div class="footer-copyright">
+                    <p>&copy; 2024 Build Me Up. All rights reserved.</p>
+                    <p>Made with <i class="fas fa-heart"></i> for students everywhere</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/utils.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/app.js"></script>
+    <script src="data/ap-classes-data.js"></script>
+    <script src="js/ap-classes.js"></script>
+    <script src="data/sat-data.js"></script>
+    <script src="js/sat-prep.js"></script>
+    <script src="data/college-admissions-data.js"></script>
+    <script src="js/college-admissions.js"></script>
+    <script src="data/fafsa-scholarships-data.js"></script>
+    <script src="js/fafsa-help.js"></script>
+    <script src="data/internships-data.js"></script>
+    <script src="js/internships.js"></script>
+    <script src="data/majors-minors-data.js"></script>
+    <script src="js/majors-minors.js"></script>
+    <script src="data/statistics-data.js"></script>
+    <script src="js/statistics.js"></script>
+    <script src="data/ai-responses-data.js"></script>
+    <script src="js/ask-ai.js"></script>
+    <script src="data/college-database-data.js"></script>
+    <script src="js/college-database.js"></script>
+</body>
+</html>
